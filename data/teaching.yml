@@ -1,0 +1,29 @@
+- years: "2026"
+  term: Winter
+  course:
+    en: "Deep Learning for Regulatory Genomics: Modeling Sequence-to-Function"
+    ja: Sequence-to-function深層学習モデル実習
+  level: MSc
+  institution: {en: Heidelberg University, ja: ハイデルベルク大学}
+  role: {en: Teaching Assistant, ja: ティーチングアシスタント}
+  details:
+    en: co-developed course content; delivered two 2-hour integrated lecture–practical sessions; mentored student research projects over a 2-month period.
+    ja: 授業内容の共同開発、2時間の講義・実習を2回担当、2か月にわたる学生研究プロジェクトの指導
+- years: "2023-2025"
+  term: Spring
+  course: {en: Evolutionary Genomics Practical, ja: 進化ゲノミクス実習}
+  level: BSc
+  institution: {en: Heidelberg University, ja: ハイデルベルク大学}
+  role: {en: Teaching Assistant, ja: ティーチングアシスタント}
+  details:
+    en: delivered two 1-day integrated lecture–practical courses; assessed and graded student reports.
+    ja: 1日完結の講義・実習を2回担当、学生レポートの評価・採点
+- years: "2022-2025"
+  term: Winter
+  course:
+    en: "Lecture Frontiers in Biosciences I: Genome Structure and Evolution"
+    ja: 生命科学の最前線I：ゲノム構造と進化
+  level: BSc
+  institution: {en: Heidelberg University, ja: ハイデルベルク大学}
+  role: {en: Teaching Assistant, ja: ティーチングアシスタント}
+  details: {en: delivered a 2-hour lecture., ja: 2時間の講義を担当}

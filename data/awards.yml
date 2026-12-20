@@ -1,0 +1,36 @@
+- name: {en: Young Scientist Oral Presentation Award, ja: 一般口頭若手発表賞}
+  organization: {en: The Molecular Biology Society of Japan, ja: 日本分子生物学会}
+  years: "2026"
+  date: "2026-12"
+- name: {en: Travel grant for early career researchers, ja: 海外若手研究者招聘企画}
+  organization: {en: The Molecular Biology Society of Japan, ja: 日本分子生物学会}
+  amount: "€1,120"
+  years: "2026"
+  date: "2026-12"
+- name: {en: Fellowship for PhD study outside Japan, ja: 海外留学奨学生}
+  organization: {en: Takenaka Scholarship Foundation, ja: 竹中育英会}
+  amount: "€23,800 / year"
+  years: "2022-2027"
+  date: "2022-06"
+- name:
+    en: Satoshi Arima Memorial Fellowship (Excellent paper award in Medical Scientist Training Program)
+    ja: 有馬聡記念フェローシップ
+  organization: {en: "Faculty of Medicine, The University of Tokyo", ja: 東京大学医学部}
+  amount: "$900"
+  years: "2021"
+  date: "2021-12"
+- name: {en: Junior Investigator Poster Award, ja: ジュニア研究者ポスター賞}
+  organization: {en: The Japan Neuroscience Society, ja: 日本神経科学学会}
+  years: "2021"
+  date: "2021-07"
+- name: {en: Satta Medical Student Scholarship, ja: 颯田医学奨学会 奨学生}
+  organization: {en: Satta Medical Student Scholarship Foundation, ja: 颯田医学奨学会}
+  amount: "$3,360 / year"
+  years: "2020-2021"
+  date: "2020-04"
+- name: {en: Best Poster Award, ja: 最優秀ポスター賞}
+  organization:
+    en: Medical Scientist Training Program Retreat, The University of Tokyo
+    ja: 東京大学 MD研究者育成プログラム リトリート
+  years: "2019"
+  date: "2019-03"

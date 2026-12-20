@@ -1,0 +1,13 @@
+{% extends "base.html" %}{% import "macros.html" as m %}
+{% macro item(x) %}
+<li id="{{ x.id }}"><div class="when">{{ x.date[:4] }}</div>
+  <div class="thumb" aria-hidden="true">{% if x.id in animations %}{% include "animations/" + x.id + ".svg" %}{% elif x.id in thumbs %}{% include "thumbs/" + x.id + ".svg" %}{% endif %}</div>
+  <div>
+  <h3 lang="en">{% if x.summary %}<a href="{{ prefix }}/papers/{{ x.id }}/">{{ x.title }}</a>{% else %}{{ x.title }}{% endif %}{{ m.tag(x, ui) }}</h3>
+  {{ m.author_list(x, ui) }}<p class="journal"><i lang="en">{{ x.journal }}</i>{% if x.type == "preprint" %} · {{ ui.preprint }}{% endif %}</p>{{ m.links(x, ui) }}</div></li>
+{% endmacro %}
+{% block main %}
+<section class="wrap page-head"><h1>{{ ui.nav_publications }}</h1><p class="fine">{{ ui.marks }}</p><p class="fine">{{ ui.thumb_note }}</p></section>
+<section class="wrap"><h2 class="sub">{{ ui.main_papers }}</h2><ol class="pubs">{% for x in main_papers %}{{ item(x) }}{% endfor %}</ol></section>
+<section class="wrap"><h2 class="sub">{{ ui.other_papers }}</h2><ol class="pubs">{% for x in others %}{{ item(x) }}{% endfor %}</ol></section>
+{% endblock %}

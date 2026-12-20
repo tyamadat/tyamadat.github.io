@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% macro talks(kind) %}
+<ul class="entries">{% for t in data.presentations if (t.type == "poster") == kind %}
+  <li><div class="when">{{ pretty_date(t.date, lang) }}</div><div>{% if not kind %}<span class="tag">{{ ui["t_" + t.type] }}</span> {% endif %}{{ t.event[lang] }}<span class="dim"> {{ t.location[lang] }}</span></div></li>
+{% endfor %}</ul>
+{% endmacro %}
+{% block main %}
+<section class="wrap page-head cvhead"><div><h1>CV</h1><p>{{ p.role[lang] }}<br>{{ p.affiliation[lang] }}</p></div>
+  {% if has_pdf %}<div class="buttons"><a class="button" href="/cv.pdf" download="Tetsuya_Yamada_CV.pdf" data-goatcounter-click="cv-download">{{ ui.download_pdf }}</a><a class="button quiet" href="/cv.pdf" data-goatcounter-click="cv-open">{{ ui.open_pdf }}</a></div>{% else %}<p class="fine">{{ ui.pdf_missing }}</p>{% endif %}
+</section>
+<section class="wrap cv">
+  <h2>{{ ui.education }}</h2>
+  <ul class="entries">{% for e in data.education %}<li><div class="when">{{ e.start[:4] }}–{{ e.end[:4] if e.end else ui.now }}</div><div><b>{{ e.institution[lang] }}</b><br>{{ e.degree[lang] }}</div></li>{% endfor %}</ul>
+  <h2>{{ ui.awards }}</h2>
+  <ul class="entries">{% for a in data.awards %}<li><div class="when">{{ a.years|replace("-", "–") }}</div><div>{{ a.name[lang] }}<br><span class="dim">{{ a.organization[lang] }}</span></div></li>{% endfor %}</ul>
+  <h2>{{ ui.talks }}</h2>{{ talks(false) }}
+  <h2>{{ ui.posters }}</h2>{{ talks(true) }}
+  <h2>{{ ui.teaching }}</h2>
+  <ul class="entries">{% for t in data.teaching %}<li><div class="when">{{ t.years|replace("-", "–") }}</div><div>{{ t.course[lang] }}<br><span class="dim">{{ t.institution[lang] }} · {{ t.level }}</span></div></li>{% endfor %}</ul>
+  <h2>{{ ui.service }}</h2>
+  <ul class="entries">{% for r in data.service.peer_review %}<li><div class="when">{{ r.years }}</div><div>{{ ui.peer_review }}: <i lang="en">{{ r.journal }}</i></div></li>{% endfor %}
+  {% for r in data.service.community %}<li><div class="when">{{ r.years|replace("-", "–") }}</div><div>{{ r.role[lang] }}<br><span class="dim">{{ r.organization[lang] }}</span></div></li>{% endfor %}</ul>
+</section>
+{% if has_pdf %}<section class="wrap viewer" id="pdf"><div class="head"><h2>{{ ui.full_cv }}</h2>{% if ui.cv_english_only %}<p>{{ ui.cv_english_only }}</p>{% endif %}</div>
+  <iframe src="/cv.pdf" title="{{ ui.pdf_viewer }}" loading="lazy"></iframe></section>{% endif %}
+{% endblock %}

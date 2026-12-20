@@ -1,0 +1,12 @@
+- section: Languages
+  items:
+    - {name: Japanese, text: mother tongue}
+    - {name: English, text: fluent}
+    - {name: German, text: beginner}
+- section: IT
+  items:
+    - {name: Languages, text: "Python, R, Bash, awk"}
+    - {name: Tools, text: "Git, Docker, AWS"}
+- section: Others
+  items:
+    - {name: Sports, text: "bouldering, tennis, badminton, marathon"}

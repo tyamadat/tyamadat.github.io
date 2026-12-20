@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+<meta name="author" content="{{ p.name[lang] }}">
+<link rel="canonical" href="{{ site }}{{ path }}">
+<link rel="alternate" hreflang="en" href="{{ site }}{{ alternates.en }}">
+<link rel="alternate" hreflang="ja" href="{{ site }}{{ alternates.ja }}">
+<link rel="alternate" hreflang="x-default" href="{{ site }}{{ alternates.en }}">
+<meta property="og:type" content="{{ 'profile' if not route else 'article' if route.startswith('papers/') else 'website' }}">
+<meta property="og:site_name" content="{{ p.name[lang] }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ site }}{{ path }}">
+<meta property="og:locale" content="{{ 'ja_JP' if lang == 'ja' else 'en_US' }}">
+<meta property="og:image" content="{{ site }}/assets/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@{{ p.twitter }}">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/site.css?v={{ version }}">
+<script>document.documentElement.classList.add("js")</script>
+<script type="application/ld+json">{{ ld }}</script>
+</head>
+<body>
+<a class="skip" href="#main">{{ ui.skip }}</a>
+<header class="top wrap">
+  <a class="brand" href="{{ prefix }}/">{{ p.name[lang] }}</a>
+  <nav aria-label="Main">
+    <a href="{{ prefix }}/"{% if route == "" %} aria-current="page"{% endif %}>{{ ui.nav_home }}</a>
+    {% for r in ("research", "publications", "cv") %}
+    <a href="{{ prefix }}/{{ r }}/"{% if route == r %} aria-current="page"{% endif %}>{{ ui["nav_" + r] }}</a>
+    {% endfor %}
+  </nav>
+  <div class="toggle" role="group" aria-label="{{ ui.language }}">
+    <a href="{{ alternates.en }}" hreflang="en" lang="en"{% if lang == "en" %} aria-current="true"{% endif %}>EN</a>
+    <a href="{{ alternates.ja }}" hreflang="ja" lang="ja"{% if lang == "ja" %} aria-current="true"{% endif %}>日本語</a>
+  </div>
+</header>
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+<footer class="wrap" id="contact">
+  <h2>{{ ui.contact }}</h2>
+  <p class="mail"><a href="mailto:{{ p.email }}">{{ p.email }}</a></p>
+  <p>{{ p.affiliation[lang] }}<br>{{ p.address[lang] }}</p>
+  <ul class="links">
+    <li><a rel="me" href="https://scholar.google.com/citations?user={{ p.scholar }}">Google Scholar</a></li>
+    <li><a rel="me" href="https://orcid.org/{{ p.orcid }}">ORCID</a></li>
+    <li><a rel="me" href="https://researchmap.jp/{{ p.researchmap }}">researchmap</a></li>
+    <li><a rel="me" href="https://github.com/{{ p.github }}">GitHub</a></li>
+    <li><a rel="me" href="https://x.com/{{ p.twitter }}">X</a></li>
+    <li><a rel="me" href="https://www.linkedin.com/in/{{ p.linkedin }}">LinkedIn</a></li>
+  </ul>
+  <p class="fine">© {{ year }} {{ p.name[lang] }} · <a href="{{ prefix }}/privacy/">{{ ui.privacy }}</a></p>
+</footer>
+<script src="/assets/js/site.js?v={{ version }}" defer></script>
+{% if p.goatcounter %}
+<script data-goatcounter="https://{{ p.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{% endif %}
+</body>
+</html>

@@ -1,0 +1,71 @@
+layers:
+  - id: genome
+    name: {en: Genome, ja: ゲノム}
+    text:
+      en: The DNA sequence changes, from single letters to longer stretches. Most changes do nothing, so the first question is which ones matter.
+      ja: DNAの配列が変わります。一文字の置換から、より長い配列の挿入や欠失までさまざまです。多くの変化は影響を及ぼさないため、まず問うべきは「どれが重要か」です。
+  - id: chromatin
+    name: {en: Chromatin accessibility, ja: クロマチンの開き具合}
+    text:
+      en: Cis-regulatory elements, the switches of genes, work where chromatin is open. A change in sequence can open or close it.
+      ja: 遺伝子のスイッチであるシス制御配列は、クロマチンが開いた場所で働きます。配列の変化は、クロマチンの開閉を左右します。
+  - id: expression
+    name: {en: Gene expression, ja: 遺伝子発現}
+    text:
+      en: Switches set how much of each gene is used, where in the body, and when.
+      ja: スイッチは、どの遺伝子を、どこで、いつ、どれだけ使うかを決めます。
+  - id: celltype
+    name: {en: Cell type, ja: 細胞種}
+    text:
+      en: Different combinations of active genes produce different cells from the same genome.
+      ja: 働く遺伝子の組み合わせの違いが、同じゲノムから異なる細胞を生み出します。
+  - id: phenotype
+    name: {en: Phenotype, ja: 表現型}
+    text:
+      en: Cells build bodies. At this level we see what makes a species different, and who is at risk of disease.
+      ja: 細胞が身体をつくります。種の違いや、病気のかかりやすさが現れるのはこの段階です。
+approach:
+  - name: {en: Data, ja: データ}
+    text:
+      en: Genomes, single-cell measurements and deep-learning models that read DNA sequence, compared across species.
+      ja: ゲノム、単一細胞計測、DNA配列を読み取る深層学習モデルを、種を超えて比較します。
+  - name: {en: Theory, ja: 理論}
+    text:
+      en: Population genetics, evolutionary and mathematical models that explain why the data look the way they do.
+      ja: 集団遺伝学、進化モデル、数理モデルによって、データがなぜそうなるのかを説明します。
+  - name: {en: Experiments, ja: 実験}
+    text:
+      en: Testing whether predicted changes really have the effect we expect.
+      ja: 予測された変化が、本当に期待どおりの効果をもつのかを確かめます。
+path:
+  - years: 2016–2022
+    place: {en: The University of Tokyo, ja: 東京大学}
+    title: {en: Medicine, ja: 医学}
+    text:
+      en: I trained as a physician and received my M.D. in 2022. In parallel, I joined a research program for medical students.
+      ja: 医学部で学び、2022年に卒業しました。並行して、医学生向けの研究者育成プログラムに参加しました。
+  - years: 2018–2022
+    place: {en: Hiroki Ueda lab and Shoi Shi lab, ja: 上田泰己研究室・史蕭逸研究室}
+    title: {en: Mathematical modeling of sleep and the COVID-19 epidemic, ja: 睡眠とCOVID-19流行の数理モデリング}
+    text:
+      en: I built mathematical models of neurons during sleep, and of how COVID-19 spread across Japan.
+      ja: 睡眠中の神経細胞や、日本におけるCOVID-19の広がりを数理モデルで研究しました。
+    papers: [sleep-spindles, infection-mobility]
+  - years: 2020–2021
+    place: {en: Ryuichiro Nakato lab, ja: 中戸隆一郎研究室}
+    title: {en: Epigenomes, ja: エピゲノム}
+    text:
+      en: I worked on computational methods that fill in missing epigenome data.
+      ja: 欠けているエピゲノムデータを補完する計算手法に取り組みました。
+  - years: 2022–
+    place: {en: Henrik Kaessmann lab, ja: Henrik Kaessmann研究室}
+    title: {en: Evolution, ja: 進化}
+    text:
+      en: I study how gene regulation evolved. I began by comparing the developing cerebellum across mammals. I now ask how genetic changes specific to humans altered gene regulation across many tissues and cell types.
+      ja: 遺伝子制御の進化を研究しています。はじめに、発生期の小脳を哺乳類の種間で比較しました。現在は、ヒトに特異的な遺伝的変化が、さまざまな組織や細胞種の遺伝子制御をどのように変えたのかを調べています。
+    papers: [mammalian-cerebellum, transposable-elements, human-regulatory-evolution, cerebellum-review]
+  - years: {en: Future, ja: 将来}
+    title: {en: "What's next?", ja: これから}
+    text:
+      en: The changes that made us human may also influence who gets ill. I want to connect evolution to disease susceptibility in human populations. Beyond humans, I want to understand how genetic changes give rise to phenotypic innovations across the tree of life.
+      ja: 私たちをヒトにした変化は、病気のかかりやすさにも関わっているかもしれません。進化の研究を、ヒト集団における疾患感受性の理解につなげたいと考えています。さらにその先では、ヒトに限らず生命の系統樹全体を見渡し、新しい表現型がどのような遺伝的変化から生まれるのかを明らかにすることを目指しています。

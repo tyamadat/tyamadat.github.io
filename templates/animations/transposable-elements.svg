@@ -1,0 +1,16 @@
+{% set L = {
+ "en": {"a": "A jumping gene that carries a switch", "b": "Its copies spread the switch", "c": "Preserved copies in open chromatin work", "d": "in one cell type", "o": "open chromatin", "alt": "A transposable element that already carries a regulatory sequence copies itself to several places in the genome, and each copy brings the sequence along. In many copies the sequence decays. Copies that keep it and sit in open chromatin act as gene switches in one cell type. Preserved copies in closed chromatin stay silent."},
+ "ja": {"a": "スイッチをもつ「動く遺伝子」", "b": "コピーがスイッチをゲノムに広げる", "c": "配列が保たれ、開いた場所にあるコピーが働く", "d": "特定の細胞種で働く", "o": "開いたクロマチン", "alt": "もともと制御配列をもつ転移因子が自らをコピーし、制御配列ごとゲノムのさまざまな場所に広がる。多くのコピーでは配列が崩れていく。配列を保ち、開いたクロマチンにあるコピーは、特定の細胞種で遺伝子のスイッチとして働く。配列を保っていても、閉じたクロマチンにあるコピーは働かない。"}
+}[lang] %}
+<svg class="anim te" viewBox="0 0 640 400" role="img" aria-label="{{ L.alt }}" data-play>
+  <text class="lab p1" x="30" y="38">{{ L.a }}</text><text class="lab p2" x="30" y="38">{{ L.b }}</text><text class="lab red p3" x="30" y="38">{{ L.c }}</text>
+  {% for x, y in ((250, 140), (500, 240)) %}<rect class="open" x="{{ x - 38 }}" y="{{ y - 74 }}" width="126" height="90" rx="6"/>{% endfor %}
+  <text class="lab" x="624" y="282" text-anchor="end">{{ L.o }}</text>
+  {% for y in (140, 240, 340) %}<path class="base thick" d="M30 {{ y }}H610"/>{% endfor %}
+  {% for x, y, kind in ((70,140,"lost"),(250,140,"keep"),(470,140,"lost"),(120,240,"lost"),(330,240,"shut"),(500,240,"keep"),(60,340,"shut"),(210,340,"lost"),(370,340,"lost"),(530,340,"lost")) %}
+  <g class="copy {{ kind }}" style="--k:{{ loop.index0 }}">
+    {% if kind == "keep" %}<path class="pk" style="transform-origin:0 {{ y - 10 }}px" d="M{{ x - 22 }} {{ y - 10 }}C{{ x + 8 }} {{ y - 10 }} {{ x + 8 }} {{ y - 62 }} {{ x + 25 }} {{ y - 62 }}S{{ x + 42 }} {{ y - 10 }} {{ x + 72 }} {{ y - 10 }}Z"/>{% endif %}
+    <rect x="{{ x }}" y="{{ y - 9 }}" width="50" height="18" rx="2"/><path class="marks" d="M{{ x + 12 }} {{ y - 9 }}v18M{{ x + 21 }} {{ y - 9 }}v18M{{ x + 36 }} {{ y - 9 }}v18"/>
+  </g>{% endfor %}
+  <g class="p3"><svg x="348" y="62" width="56" height="56" viewBox="186 55 34 34">{{ shape("neuron") }}</svg><text class="lab red" x="414" y="84">{{ L.d }}</text></g>
+</svg>

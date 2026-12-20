@@ -1,0 +1,88 @@
+title_home: {en: "Tetsuya Yamada – Human evolution and gene regulation", ja: "山田哲矢（Tetsuya Yamada）– ヒトの進化と遺伝子制御"}
+desc_home:
+  en: Tetsuya Yamada studies which genetic changes make us human, using genomics and deep learning at Heidelberg University (ZMBH).
+  ja: 山田哲矢は、ハイデルベルク大学（ZMBH）で、ゲノミクスと深層学習を用いてヒトをヒトにした遺伝的変化を研究しています。
+title_research: {en: "Research – Tetsuya Yamada", ja: "研究 – 山田哲矢"}
+desc_research:
+  en: How a change in DNA reaches the phenotype, through chromatin accessibility, gene expression and cell types. Research by Tetsuya Yamada, Heidelberg University.
+  ja: DNAの変化は、クロマチンの開き具合、遺伝子発現、細胞種を経て、どのように表現型に至るのか。ハイデルベルク大学・山田哲矢の研究。
+title_publications: {en: "Publications – Tetsuya Yamada", ja: "論文 – 山田哲矢"}
+desc_publications:
+  en: Papers and preprints by Tetsuya Yamada on human evolution, gene regulation, the cerebellum, sleep and the COVID-19 epidemic.
+  ja: ヒトの進化、遺伝子制御、小脳、睡眠、COVID-19に関する山田哲矢の論文・プレプリント一覧。
+title_cv: {en: "CV – Tetsuya Yamada", ja: "CV（履歴書）– 山田哲矢"}
+desc_cv:
+  en: Curriculum vitae of Tetsuya Yamada, M.D., PhD student at Heidelberg University. Read it online or download the PDF.
+  ja: 山田哲矢（ハイデルベルク大学博士課程）の経歴、受賞、発表、教育歴。PDF版も閲覧・ダウンロードできます。
+title_privacy: {en: "Privacy – Tetsuya Yamada", ja: "プライバシー – 山田哲矢"}
+desc_privacy: {en: How this website handles visitor data., ja: このウェブサイトでの訪問者データの扱いについて。}
+nav_home: {en: Home, ja: ホーム}
+nav_research: {en: Research, ja: 研究}
+nav_publications: {en: Publications, ja: 論文}
+nav_cv: {en: CV, ja: CV}
+language: {en: Language, ja: 言語}
+review: {en: (Review), ja: （総説）}
+skip: {en: Skip to content, ja: 本文へ}
+tree_alt:
+  en: Evolutionary tree of modern humans, Neandertals and Denisovans, chimpanzees and bonobos, gorillas and orangutans. The human lineage is highlighted in red, with one genetic change marked on it. The tree continues into a wider tree of life.
+  ja: 現生人類、ネアンデルタール人とデニソワ人、チンパンジーとボノボ、ゴリラ、オランウータンの系統樹。ヒトの系統が赤く示され、その上に一つの遺伝的変化が記されている。系統樹はさらに広い生命の樹へと続いている。
+sp_human: {en: Modern human, ja: 現生人類}
+sp_archaic1: {en: Neandertal, ja: ネアンデル}
+sp_archaic2: {en: Denisovan, ja: タール人}
+sp_archaic3: {en: "", ja: デニソワ人}
+sp_chimp1: {en: Chimpanzee, ja: チンパンジー}
+sp_chimp2: {en: Bonobo, ja: ボノボ}
+sp_gorilla: {en: Gorilla, ja: ゴリラ}
+sp_orangutan: {en: Orangutan, ja: オランウータン}
+a_change: {en: genetic change, ja: 遺伝的変化}
+chain_title: {en: From genome to phenotype, ja: ゲノムから表現型へ}
+chain_intro:
+  en: I follow a genetic change through each layer it has to pass to make a difference.
+  ja: 一つの遺伝的変化が違いを生むまでに通る、それぞれの階層をたどります。
+selected: {en: Selected work, ja: 主な研究}
+all_publications: {en: All publications, ja: すべての論文}
+about: {en: About, ja: プロフィール}
+about_text:
+  en: I trained as a physician at the University of Tokyo and moved from models of sleep and the COVID-19 epidemic to evolution. I am now a PhD student with Henrik Kaessmann at Heidelberg University.
+  ja: 東京大学医学部を卒業後、睡眠やCOVID-19流行の数理モデルの研究を経て、進化の研究に進みました。現在はハイデルベルク大学のHenrik Kaessmann研究室で博士課程に在籍しています。
+see_cv: {en: See my CV, ja: CVを見る}
+contact: {en: Contact, ja: 連絡先}
+bookshelf: {en: Recently read, ja: 最近読んだ本}
+read_more: {en: Read the summary, ja: 要約を読む}
+covers: {en: Layers covered, ja: 扱う階層}
+approach: {en: How I work, ja: 研究のアプローチ}
+approach_intro: {en: I aim to combine three ways of asking the same question., ja: 一つの問いに、三つの方法を組み合わせて取り組むことを目指しています。}
+my_path: {en: My path, ja: これまでの歩み}
+main_papers: {en: First and co-first author, ja: 筆頭・共同筆頭著者}
+other_papers: {en: Contributions, ja: 共著論文}
+marks: {en: "* co-first author   † corresponding author", ja: "* 共同筆頭著者　† 責任著者"}
+preprint: {en: Preprint, ja: プレプリント}
+paper: {en: Paper, ja: 論文}
+code: {en: Code, ja: コード}
+app: {en: Interactive data, ja: データ閲覧アプリ}
+press: {en: Press release, ja: プレスリリース}
+press_ja: {en: "(Japanese)", ja: ""}
+press_en: {en: "", ja: （英語）}
+thumb_note: {en: The small drawings are schematic. They are not figures from the papers., ja: 小さな図は内容を簡略化した模式図で、論文中の図ではありません。}
+show_authors: {en: Show all authors, ja: 全著者を表示}
+schematic: {en: "Schematic, not to scale.", ja: 模式図（実際の縮尺ではありません）}
+download_pdf: {en: Download PDF, ja: PDFをダウンロード}
+open_pdf: {en: Open PDF, ja: PDFを開く}
+pdf_missing: {en: The PDF is being prepared., ja: PDFは準備中です。}
+pdf_viewer: {en: "CV of Tetsuya Yamada (PDF)", ja: 山田哲矢のCV（PDF）}
+full_cv: {en: Full CV, ja: CV全文}
+cv_english_only: {en: "", ja: PDF版は英語です。}
+education: {en: Education, ja: 学歴}
+awards: {en: "Awards, fellowships and grants", ja: 受賞・奨学金・助成}
+talks: {en: Talks, ja: 講演・口頭発表}
+posters: {en: Posters, ja: ポスター発表}
+teaching: {en: Teaching, ja: 教育}
+service: {en: Academic service, ja: 学術活動}
+peer_review: {en: Peer review, ja: 査読}
+now: {en: present, ja: 現在}
+t_invited: {en: Invited talk, ja: 招待講演}
+t_short: {en: Talk, ja: 口頭発表}
+t_seminar: {en: Seminar, ja: セミナー}
+t_poster: {en: Poster, ja: ポスター}
+privacy: {en: Privacy, ja: プライバシー}
+back_publications: {en: All publications, ja: 論文一覧へ}

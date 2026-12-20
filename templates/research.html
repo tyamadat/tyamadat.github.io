@@ -1,0 +1,22 @@
+{% extends "base.html" %}{% import "macros.html" as m %}
+{% block main %}
+<section class="wrap page-head"><h1>{{ ui.chain_title }}</h1><p class="intro">{{ ui.chain_intro }}</p></section>
+<section class="wrap">{% include "chain.html" %}
+  <div class="matrix" role="table" aria-label="{{ ui.covers }}">
+    {% for x in main_papers if x.layers %}
+    <div class="mrow" role="row"><div role="cell" class="mtitle"><a href="{{ prefix }}/papers/{{ x.id }}/">{{ x.short[lang] }}{{ m.tag(x, ui) }}</a></div>
+      {% for layer in data.research.layers %}<div role="cell" class="mcell{% if layer.id in x.layers %} yes{% endif %}"><span class="vh">{{ layer.name[lang] if layer.id in x.layers else "–" }}</span></div>{% endfor %}</div>
+    {% endfor %}
+  </div>
+</section>
+<section class="wrap"><div class="head"><h2>{{ ui.approach }}</h2><p>{{ ui.approach_intro }}</p></div>
+  <div class="three">{% for a in data.research.approach %}<div><h3>{{ a.name[lang] }}</h3><p>{{ a.text[lang] }}</p></div>{% endfor %}</div>
+</section>
+<section class="wrap" id="path"><div class="head"><h2>{{ ui.my_path }}</h2></div>
+  <ol class="path">{% for s in data.research.path %}
+    <li><div class="when">{{ s.years if s.years is string else s.years[lang] }}</div>
+      <div><h3>{{ s.title[lang] }}</h3>{% if s.place %}<p class="place">{{ s.place[lang] }}</p>{% endif %}<p>{{ s.text[lang] }}</p>
+      {% if s.papers %}<ul class="rows small">{% for id in s.papers %}<li><a href="{{ prefix }}/papers/{{ id }}/">{{ by_id[id].short[lang] }}{{ m.tag(by_id[id], ui) }}</a>{{ m.source(by_id[id]) }}</li>{% endfor %}</ul>{% endif %}</div></li>
+  {% endfor %}</ol>
+</section>
+{% endblock %}

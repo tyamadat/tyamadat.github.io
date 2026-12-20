@@ -1,0 +1,34 @@
+{% extends "base.html" %}{% import "macros.html" as m %}
+{% block main %}
+<section class="hero wrap" data-play>
+  <h1>{{ p.headline[lang] }}</h1>
+  <div class="tree-box">{% include "tree.svg" %}</div>
+  <div class="statement">{% for t in p.statement[lang] %}<p>{{ t }}</p>{% endfor %}</div>
+</section>
+<section class="wrap">
+  <div class="head"><h2>{{ ui.chain_title }}</h2><p>{{ ui.chain_intro }}</p></div>
+  {% include "chain.html" %}
+</section>
+<section class="wrap">
+  <div class="head"><h2>{{ ui.selected }}</h2></div>
+  <ul class="works">
+    {% for x in main_papers if x.summary %}
+    <li>{% if x.id in animations %}<figure>{% include "animations/" + x.id + ".svg" %}<figcaption>{{ x.figure_note[lang] if x.figure_note else ui.schematic }}</figcaption></figure>{% endif %}
+      <h3><a href="{{ prefix }}/papers/{{ x.id }}/">{{ x.short[lang] }}{{ m.tag(x, ui) }}</a></h3><p>{{ m.source(x) }}</p></li>
+    {% endfor %}
+  </ul>
+  <p class="more"><a href="{{ prefix }}/publications/">{{ ui.all_publications }}</a></p>
+</section>
+<section class="wrap about">
+  <img src="/assets/img/portrait.jpg" width="400" height="400" alt="{{ p.name[lang] }}" loading="lazy">
+  <div><h2>{{ ui.about }}</h2><p>{{ ui.about_text }}</p><p class="more"><a href="{{ prefix }}/research/#path">{{ ui.my_path }}</a><a href="{{ prefix }}/cv/">{{ ui.see_cv }}</a></p></div>
+</section>
+{% if data.books %}
+<section class="wrap">
+  <div class="head"><h2>{{ ui.bookshelf }}</h2></div>
+  <ul class="shelf">{% for b in data.books[:8] %}<li>
+    {% if b.cover %}<img src="/{{ b.cover }}" alt="" loading="lazy">{% else %}<div class="cover" aria-hidden="true"><span>{{ b.title }}</span><small>{{ b.author }}</small></div>{% endif %}
+    <p><cite>{{ b.title }}</cite><br>{{ b.author }}</p>{% if b.note and b.note[lang] %}<p class="note">{{ b.note[lang] }}</p>{% endif %}</li>{% endfor %}</ul>
+</section>
+{% endif %}
+{% endblock %}

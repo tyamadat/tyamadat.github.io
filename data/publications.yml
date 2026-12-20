@@ -1,0 +1,338 @@
+- id: human-regulatory-evolution
+  group: main
+  title: Reconstructing human gene regulatory evolution using deep learning
+  authors:
+    - name: Yamada, Tetsuya
+      corresponding: true
+    - name: Yuan, Xuefei
+    - name: Zeberg, Hugo
+    - name: Soltys, Volker
+    - name: Lana Alberro, Mikel
+    - name: Sarropoulos, Ioannis
+    - name: Pääbo, Svante
+    - name: Kaessmann, Henrik
+      corresponding: true
+  journal: bioRxiv
+  date: '2026-10-23'
+  type: preprint
+  doi: 10.64898/2026.10.22.760916
+  layers:
+    - genome
+    - chromatin
+    - expression
+  code: https://gitlab.com/kaessmannlab/human-specific-cres
+  short:
+    en: Identifying human-specific gene switches
+    ja: ヒト特異的な遺伝子スイッチを同定する
+  summary:
+    en: Millions of single DNA letters changed on the way to modern humans, but it is hard to know which of them mattered. We used a deep-learning model that reads DNA sequence to predict how about 17 million human-specific changes affect the switches that control genes, across 305 tissues and cell types. We found about 71,000 predicted gains of regulatory activity. Most reused switches that were already active in another tissue. Genes linked to more gains tended to be more active in humans, and nearly all gains now shared by all humans arose before our lineage split from Neandertals and Denisovans.
+    ja: 現生人類に至る過程で、DNAの文字は数多く書き換わりました。しかし、そのうちどれが重要だったのかを見分けるのは容易ではありません。本研究では、DNA配列を読み取る深層学習モデルを用いて、ヒト系統に特異的な約1,700万の一塩基置換が、遺伝子のスイッチ（シス制御配列）に与える影響を305の組織・細胞種で予測しました。その結果、制御活性の獲得が約71,000か所で予測され、その多くは別の組織ですでに働いていたスイッチの転用でした。獲得が多い遺伝子ほどヒトで発現が高い傾向があり、現代人全体に固定した獲得のほぼすべてが、ネアンデルタール人やデニソワ人との分岐より前に生じていました。
+- id: transposable-elements
+  group: main
+  title: Gene regulatory innovations from transposable elements in primate cerebellum development
+  authors:
+    - name: Yamada, Tetsuya
+      corresponding: true
+    - name: Sepp, Mari
+    - name: Sarropoulos, Ioannis
+      corresponding: true
+    - name: Kaessmann, Henrik
+      corresponding: true
+  journal: Nature Communications
+  date: '2026-07-30'
+  type: article
+  doi: 10.1038/s41467-026-75700-7
+  layers:
+    - genome
+    - chromatin
+    - expression
+    - celltype
+  code: https://gitlab.com/kaessmannlab/cerebellum_te
+  short:
+    en: Did jumping genes spread gene switches?
+    ja: 「動く遺伝子」は遺伝子スイッチを拡散したのか
+  summary:
+    en: Transposable elements are DNA sequences that have copied themselves throughout our genome. Some copies now help control genes. Using single-cell data from the developing cerebellum of human, macaque, marmoset and mouse, together with a deep-learning model, we asked which elements can take on this role and why. Twelve families already carried complex regulatory sequences in their ancestral form. Whether a copy is active today depends mainly on how well that sequence was preserved and on where in the genome it landed.
+    ja: 転移因子は、ゲノム中に自らのコピーを増やしてきたDNA配列で、その一部は現在、遺伝子の制御に関わっています。本研究では、ヒト・マカク・マーモセット・マウスの発生期小脳の単一細胞データと深層学習モデルを用いて、どの転移因子が制御配列になりうるのか、その理由は何かを調べました。12のサブファミリーは、祖先の段階ですでに複雑な制御配列を備えていました。現在のコピーが働くかどうかは、主にその配列がどれだけ保たれているかと、ゲノムのどこに挿入されたかによって決まります。
+- id: mammalian-cerebellum
+  group: main
+  title: The evolution of gene regulation in mammalian cerebellum development
+  authors:
+    - name: Sarropoulos, Ioannis
+      cofirst: true
+      corresponding: true
+    - name: Sepp, Mari
+      cofirst: true
+      corresponding: true
+    - name: Yamada, Tetsuya
+      cofirst: true
+      corresponding: true
+    - name: Schäfer, Philipp S. L.
+    - name: Trost, Nils
+    - name: Schmidt, Julia
+    - name: Schneider, Céline
+    - name: Drummer, Charis
+    - name: Mißbach, Sophie
+    - name: Taskiran, Ibrahim I.
+    - name: Hecker, Nikolai
+    - name: Bravo González-Blas, Carmen
+    - name: Frömel, Robert
+    - name: Joshi, Piyush
+    - name: Leushkin, Evgeny
+    - name: Arnskötter, Frederik
+    - name: Leiss, Kevin
+    - name: Okonechnikov, Konstantin
+    - name: Lisgo, Steven
+    - name: Palkovits, Miklós
+    - name: Pääbo, Svante
+    - name: Cardoso-Moreira, Margarida
+    - name: Kutscher, Lena M.
+    - name: Behr, Rüdiger
+    - name: Pfister, Stefan M.
+    - name: Aerts, Stein
+      corresponding: true
+    - name: Kaessmann, Henrik
+      corresponding: true
+  journal: Science
+  date: '2026-01-29'
+  type: article
+  doi: 10.1126/science.adw9154
+  layers:
+    - genome
+    - chromatin
+    - expression
+    - celltype
+  code: https://gitlab.com/kaessmannlab/mammalian-cerebellum-gene-regulation
+  app: https://apps.kaessmannlab.org/cerebellum_genreg_evodevo_app
+  press:
+    url: https://www.uni-heidelberg.de/en/newsroom/using-ai-to-retrace-the-evolution-of-genetic-control-elements-in-the-brain
+    lang: en
+  short:
+    en: Retracing the history of brain gene switches
+    ja: 脳の遺伝子スイッチの歴史をたどる
+  summary:
+    en: The cerebellum expanded during human evolution, but the changes in gene control behind this are largely unknown. We measured gene activity and open chromatin in single cells from six mammals, from opossum to human, and trained models that predict open chromatin from DNA sequence. Applying them to 240 mammalian species let us reconstruct when human regulatory elements appeared. Core regulatory rules are widely shared, while some elements are recent, including changes linked to the new activity of the gene THRB in human cerebellar progenitor cells.
+    ja: 小脳はヒトの進化の過程で拡大しましたが、その背景にある遺伝子制御の変化はほとんどわかっていません。本研究では、オポッサムからヒトまで6種の哺乳類について、遺伝子発現とクロマチンの開き具合を単一細胞レベルで測定し、DNA配列からクロマチンの開き具合を予測するモデルを構築しました。これを240種の哺乳類に適用し、ヒトの制御配列がいつ現れたのかを復元しました。基本的な制御の規則は広く保存されている一方、小脳前駆細胞でのTHRB遺伝子の発現獲得に関わるものなど、比較的新しい変化も見つかりました。
+- id: cerebellum-review
+  group: main
+  title: 'Evolutionary perspectives on the development of the mammalian cerebellum: From cellular diversity to gene regulatory programs'
+  authors:
+    - name: Yamada, Tetsuya
+    - name: Sarropoulos, Ioannis
+    - name: Sepp, Mari
+      corresponding: true
+  journal: Current Topics in Developmental Biology
+  date: 2026-02
+  type: chapter
+  review: true
+  doi: 10.1016/bs.ctdb.2026.01.010
+  layers:
+    - expression
+    - celltype
+    - phenotype
+  short:
+    en: How the mammalian cerebellum evolved, cell by cell
+    ja: 哺乳類の小脳の進化を細胞から読み解く
+  summary:
+    en: The cerebellum has diversified in size and shape across mammals, and its roles now reach from movement to thought and emotion. This review brings together classic comparative anatomy and recent single-cell genomics to ask how cerebellar cell types and the programs that build them have evolved.
+    ja: 小脳は哺乳類の進化の中で大きさや形を多様化させ、その役割も運動の制御から認知や情動にまで広がってきました。本総説では、古典的な比較解剖学と近年の単一細胞ゲノミクスの知見を結びつけ、小脳の細胞種とそれをつくる発生プログラムがどのように進化してきたのかを論じています。
+- id: infection-mobility
+  group: main
+  title: Estimating infection-related human mobility networks based on time series data of COVID-19 infection in Japan
+  authors:
+    - name: Yamada, Tetsuya
+      cofirst: true
+      corresponding: true
+    - name: Shi, Shoi
+      cofirst: true
+      corresponding: true
+  journal: Applied Sciences
+  date: '2022-09-15'
+  type: article
+  doi: 10.3390/app12189236
+  code: https://github.com/tyamadat/seir_pde
+  figure_note:
+    en: Positions from the effective distance map in the paper (first period analysed). Outline from Natural Earth.
+    ja: 論文の実効距離マップ（解析した最初の期間）に基づく位置。輪郭はNatural Earthによる。
+  short:
+    en: A map of Japan as the COVID-19 epidemic saw it
+    ja: COVID-19の流行から見た日本地図
+  summary:
+    en: Infections spread along human movement, which is hard to measure directly. We built a mathematical model that works backwards from case numbers to estimate how close Japan's prefectures effectively were to each other during COVID-19. These effective distances changed with states of emergency and with travel campaigns.
+    ja: 感染症は人の移動に沿って広がりますが、その移動を直接測ることは困難です。本研究では、感染者数の推移から逆算して、COVID-19流行下の日本の都道府県が実質的にどれほど「近かった」のかを推定する数理モデルを構築しました。この実効距離は、緊急事態宣言や旅行促進策に応じて変化していました。
+- id: sleep-spindles
+  group: main
+  title: A design principle of spindle oscillations in mammalian sleep
+  authors:
+    - name: Yamada, Tetsuya
+      cofirst: true
+    - name: Shi, Shoi
+      cofirst: true
+    - name: Ueda, Hiroki R.
+      corresponding: true
+  journal: iScience
+  date: 2022-02
+  type: article
+  doi: 10.1016/j.isci.2022.103873
+  code: https://github.com/tyamadat/an_spindle
+  press:
+    url: https://www.jst.go.jp/pr/announce/20220222-2/index.html
+    lang: ja
+  figure_note:
+    en: Simulated with the published model, using example parameters.
+    ja: 公開済みのモデルに例示用のパラメータを与えたシミュレーション。
+  short:
+    en: A mathematical model of sleep spindles
+    ja: 睡眠紡錘波の数理モデル
+  summary:
+    en: During sleep, the brain produces short bursts of rhythmic activity called spindles. We built a minimal mathematical model of groups of neurons to find which ion channels shape them. In the model, slowly inactivating potassium channels played a key role, while the balance between sodium and potassium leak channels influenced the calcium level inside the cell and the density of the oscillation.
+    ja: 睡眠中の脳では、紡錘波と呼ばれる短いリズム活動が現れます。本研究では、神経細胞集団の最小限の数理モデルを構築し、どのイオンチャネルがこのリズムを形づくるのかを調べました。モデルの解析から、ゆっくりと不活性化するカリウムチャネルが重要な役割を果たすこと、またナトリウムとカリウムのリークチャネルのバランスが、細胞内カルシウムの水準と振動の密度を左右することが示唆されました。
+- id: medulloblastoma-origins
+  group: other
+  title: Oncogene aberrations drive medulloblastoma progression, not initiation
+  authors:
+    - name: Okonechnikov, Konstantin
+      cofirst: true
+    - name: Joshi, Piyush
+      cofirst: true
+    - name: Körber, Verena
+    - name: Rademacher, Anne
+    - name: Bortolomeazzi, Michele
+    - name: Mallm, Jan-Philipp
+    - name: Vaillant, Jan
+    - name: da Silva, Patricia Benites Goncalves
+    - name: Statz, Britta
+    - name: Sepp, Mari
+    - name: Sarropoulos, Ioannis
+    - name: Yamada, Tetsuya
+    - name: Wittmann, Andrea
+    - name: Schramm, Kathrin
+    - name: Blattner-Johnson, Mirjam
+    - name: Fiesel, Petra
+    - name: Jones, Barbara
+    - name: Jäger, Natalie
+    - name: Milde, Till
+    - name: Pajtler, Kristian W.
+    - name: van Tilburg, Cornelis M.
+    - name: Witt, Olaf
+    - name: Bochennek, Konrad
+    - name: Weber, Katharina Johanna
+    - name: Nonnenmacher, Lisa
+    - name: Reimann, Christian
+    - name: Ghasemi, David R.
+    - name: Schüller, Ulrich
+    - name: Mynarek, Martin
+    - name: Rutkowski, Stefan
+    - name: Jones, David T. W.
+    - name: Korshunov, Andrey
+    - name: Rippe, Karsten
+    - name: Westermann, Frank
+    - name: Thongjuea, Supat
+    - name: Höfer, Thomas
+    - name: Kaessmann, Henrik
+    - name: Kutscher, Lena M.
+      corresponding: true
+    - name: Pfister, Stefan M.
+      corresponding: true
+  journal: Nature
+  date: '2025-05-07'
+  type: article
+  doi: 10.1038/s41586-025-08973-5
+  press:
+    url: https://www.dkfz.de/en/news/press-releases/detail/childhood-brain-tumors-develop-early-in-highly-specialized-nerve-cells
+    lang: en
+- id: hindbrain-atlas
+  group: other
+  title: A multi-omics atlas of human hindbrain development
+  authors:
+    - name: Joshi, Piyush
+    - name: Sepp, Mari
+    - name: Sarropoulos, Ioannis
+    - name: Trost, Nils
+    - name: Okonechnikov, Konstantin
+    - name: Yamada, Tetsuya
+    - name: Schneider, Céline
+    - name: Schmidt, Julia
+    - name: Perera, Ashwyn A.
+    - name: Wittmann, Andrea
+    - name: Blattner-Johnson, Mirjam
+    - name: Jones, Barbara
+    - name: van Tilburg, Cornelis M.
+    - name: Witt, Olaf
+    - name: Lisgo, Steven
+    - name: Palkovits, Miklós
+    - name: Jones, David T.W.
+    - name: Thongjuea, Supat
+    - name: Kaessmann, Henrik
+    - name: Pfister, Stefan M.
+    - name: Kutscher, Lena M.
+  journal: bioRxiv
+  date: '2026-02-09'
+  type: preprint
+  doi: 10.64898/2026.02.08.704646
+- id: early-brain-constraint
+  group: other
+  title: A dual genetic constraint underlies the conservation of early brains in vertebrates
+  authors:
+    - name: Senovilla-Ganzo, Rodrigo
+    - name: Bekiari, Christina
+    - name: Rueda-Alaña, Eneritz
+    - name: Yamada, Tetsuya
+    - name: Zaremba, Bastienne
+    - name: Aransay, Ana María
+    - name: Escobar, Laura
+    - name: Nilsson, Mats
+    - name: Grillo, Marco
+    - name: Kaessmann, Henrik
+    - name: García-Moreno, Fernando
+      corresponding: true
+  journal: bioRxiv
+  date: '2025-10-29'
+  type: preprint
+  doi: 10.1101/2025.10.29.684766
+- id: medulloblastoma-plasticity
+  group: other
+  title: Cell-state plasticity drives heterogeneity in Group 3/4 medulloblastoma
+  authors:
+    - name: Joshi, Piyush
+    - name: da Silva, Patricia Benites Goncalves
+    - name: Okonechnikov, Konstantin
+    - name: Stelzer, Tamina
+    - name: Sarropoulos, Ioannis
+    - name: Sepp, Mari
+    - name: Nolle, Jana
+    - name: Pour-Jamnani, Mischan V.
+    - name: Rademacher, Anne
+    - name: Yamada, Tetsuya
+    - name: Schneider, Céline
+    - name: Schmidt, Julia
+    - name: Bianchini, Luca
+    - name: Schäfer, Philipp
+    - name: Leiss, Kevin
+    - name: Bortolomeazzi, Michele
+    - name: Mallm, Jan-Philipp
+    - name: Statz, Britta
+    - name: Wittmann, Andrea
+    - name: Schramm, Kathrin
+    - name: Blattner-Johnson, Mirjam
+    - name: Fiesel, Petra
+    - name: Jones, Barbara C.
+    - name: Milde, Till
+    - name: Pajtler, Kristian W.
+    - name: van Tilburg, Cornelis M.
+    - name: Witt, Olaf
+    - name: Rippe, Karsten
+    - name: Korshunov, Andrey
+    - name: Jones, David T.W.
+    - name: Hovestadt, Volker
+    - name: Northcott, Paul A.
+    - name: Zuckermann, Marc
+    - name: Thongjuea, Supat
+    - name: Jäger, Natalie
+    - name: Kaessmann, Henrik
+    - name: Pfister, Stefan M.
+    - name: Kutscher, Lena M.
+  journal: bioRxiv
+  date: '2024-02-10'
+  type: preprint
+  doi: 10.1101/2024.02.09.579680

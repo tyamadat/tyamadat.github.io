@@ -1,0 +1,180 @@
+- date: '2026-12-03'
+  type: seminar
+  title: Reconstructing human gene regulatory evolution using deep learning
+  event:
+    en: iTHEMS Biology Seminar, RIKEN iTHEMS
+    ja: 理研iTHEMS 生物学セミナー
+  host: hosted by Dr. Leo Speidel
+  location:
+    en: Wako, Japan
+    ja: 和光
+- date: '2026-12-02'
+  type: short
+  title: A genome-wide map of gene regulatory evolution along the human lineage
+  event:
+    en: The 49th Annual Meeting of the Molecular Biology Society of Japan
+    ja: 第49回日本分子生物学会年会
+  location:
+    en: Yokohama, Japan
+    ja: 横浜
+- date: '2025-12-10'
+  type: seminar
+  event:
+    en: Nagoya University
+    ja: 名古屋大学
+  host: hosted by Dr. Masahiko Hibi
+  location:
+    en: Nagoya, Japan
+    ja: 名古屋
+- date: '2025-12-04'
+  type: invited
+  title: Gene regulatory innovations in mammalian cerebellum development
+  event:
+    en: The 48th Annual Meeting of the Molecular Biology Society of Japan
+    ja: 第48回日本分子生物学会年会
+  host: invited by Dr. Tatsumi Hirata & Dr. Yan Zhu
+  location:
+    en: Yokohama, Japan
+    ja: 横浜
+- date: '2025-11-25'
+  type: seminar
+  event:
+    en: Waseda University
+    ja: 早稲田大学
+  host: hosted by Dr. Michiaki Hamada
+  location:
+    en: Tokyo, Japan
+    ja: 東京
+- date: '2025-11-10'
+  type: seminar
+  event:
+    en: Japanese Society for Evo-Devo Researchers
+    ja: Evo-Devoの集い（進化発生学若手研究者の会）
+  location:
+    en: Online
+    ja: オンライン
+- date: '2025-06-02'
+  type: seminar
+  event:
+    en: National Institute of Genetics (NIG)
+    ja: 国立遺伝学研究所
+  host: hosted by Dr. Kenji Fukushima
+  location:
+    en: Mishima, Japan
+    ja: 三島
+- date: '2025-05-20'
+  type: seminar
+  event:
+    en: Institute for Quantitative Biology (IQB), University of Tokyo
+    ja: 東京大学定量生命科学研究所
+  host: hosted by Dr. Ryuichiro Nakato
+  location:
+    en: Tokyo, Japan
+    ja: 東京
+- date: '2024-11-27'
+  type: invited
+  title: The evolution of gene regulation in the developing mammalian cerebellum
+  event:
+    en: The 47th Annual Meeting of the Molecular Biology Society of Japan
+    ja: 第47回日本分子生物学会年会
+  host: invited by Dr. Ryuichiro Nakato
+  location:
+    en: Fukuoka, Japan
+    ja: 福岡
+- date: '2024-06-25'
+  type: short
+  title: The evolution of gene regulation in the developing mammalian cerebellum
+  event:
+    en: EuroEvoDevo 2024
+    ja: EuroEvoDevo 2024
+  location:
+    en: Helsinki, Finland
+    ja: フィンランド・ヘルシンキ
+- date: '2026-12-01'
+  type: poster
+  event:
+    en: The 49th Annual Meeting of the Molecular Biology Society of Japan
+    ja: 第49回日本分子生物学会年会
+  location:
+    en: Yokohama, Japan
+    ja: 横浜
+- date: '2025-05-07'
+  type: poster
+  event:
+    en: 11th European Conference of Comparative Neurobiology (ECCN 2025)
+    ja: 11th European Conference of Comparative Neurobiology (ECCN 2025)
+  location:
+    en: Alicante, Spain
+    ja: スペイン・アリカンテ
+- date: '2025-02-26'
+  type: poster
+  event:
+    en: 'Global insights in life sciences: bridging European and Japanese research'
+    ja: 'Global insights in life sciences: bridging European and Japanese research'
+  location:
+    en: Heidelberg, Germany
+    ja: ドイツ・ハイデルベルク
+- date: '2025-02-05'
+  type: poster
+  event:
+    en: DKFZ-ZMBH Alliance Tech OverLab Day
+    ja: DKFZ-ZMBH Alliance Tech OverLab Day
+  location:
+    en: Heidelberg, Germany
+    ja: ドイツ・ハイデルベルク
+- date: '2024-10-20'
+  type: poster
+  event:
+    en: Lake Conference — Comparative and Evolutionary Neurobiology
+    ja: Lake Conference — Comparative and Evolutionary Neurobiology
+  location:
+    en: Seattle, U.S.
+    ja: アメリカ・シアトル
+- date: '2024-09-11'
+  type: poster
+  event:
+    en: Cerebellar development and disease at single-cell resolution
+    ja: Cerebellar development and disease at single-cell resolution
+  location:
+    en: Heidelberg, Germany
+    ja: ドイツ・ハイデルベルク
+- date: 2021-12
+  type: poster
+  event:
+    en: The 44th Annual Meeting of the Molecular Biology Society of Japan
+    ja: 第44回日本分子生物学会年会
+  location:
+    en: Yokohama, Japan
+    ja: 横浜
+- date: 2021-07
+  type: poster
+  event:
+    en: The 44th Annual Meeting of the Japan Neuroscience Society
+    ja: 第44回日本神経科学大会
+  location:
+    en: Kobe, Japan
+    ja: 神戸
+- date: 2021-03
+  type: poster
+  event:
+    en: 'RIKEN BDR Symposium 2021: Structuring Biosystems'
+    ja: 'RIKEN BDR Symposium 2021: Structuring Biosystems'
+  location:
+    en: Online
+    ja: オンライン
+- date: 2020-07
+  type: poster
+  event:
+    en: Federation of European Neuroscience Societies (FENS) 2020 Virtual Forum
+    ja: Federation of European Neuroscience Societies (FENS) 2020 Virtual Forum
+  location:
+    en: Online
+    ja: オンライン
+- date: 2020-03
+  type: poster
+  event:
+    en: The 93rd Annual Meeting of the Japanese Pharmacological Society
+    ja: 第93回日本薬理学会年会
+  location:
+    en: Online
+    ja: オンライン

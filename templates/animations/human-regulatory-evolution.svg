@@ -1,0 +1,22 @@
+{% set L = {
+ "en": {"anc": "Ancestral", "hum": "Human", "seq": "DNA sequence", "motif": "new binding motif", "acc": "Chromatin accessibility", "exp": "Gene expression", "alt": "One DNA letter changes from the ancestral to the human version. This completes a protein binding motif, a peak of open chromatin appears, and the nearby gene makes more RNA. Changing the letter back undoes the effect."},
+ "ja": {"anc": "祖先型", "hum": "ヒト型", "seq": "DNA配列", "motif": "新たな結合モチーフ", "acc": "クロマチンの開き具合", "exp": "遺伝子発現", "alt": "DNAの一文字が祖先型からヒト型に変わると、タンパク質の結合モチーフが完成し、クロマチンが開いてピークが現れ、近くの遺伝子のRNAが増える。文字を元に戻すと、この効果も消える。"}
+}[lang] %}
+<svg class="anim cre" viewBox="0 0 640 400" role="img" aria-label="{{ L.alt }}" data-play>
+  <g class="state"><text class="off" x="610" y="38" text-anchor="end">{{ L.anc }}</text><text class="on red" x="610" y="38" text-anchor="end">{{ L.hum }}</text></g>
+  <text class="lab" x="30" y="38">{{ L.seq }}</text>
+  <g class="letters">
+    {% for c in "CATGACGCATC" %}{% if loop.index0 != 6 %}<text x="{{ 110 + loop.index0 * 32 }}" y="88"{% if 2 <= loop.index0 <= 8 %} class="core"{% endif %}>{{ c }}</text>{% endif %}{% endfor %}
+    <text class="off core" x="302" y="88">G</text><text class="on red core" x="302" y="88">T</text>
+  </g>
+  <g class="on"><path class="bracket" d="M162 102V110H378V102"/><text class="lab red" x="270" y="130" text-anchor="middle">{{ L.motif }}</text></g>
+  <text class="lab" x="30" y="172">{{ L.acc }}</text>
+  <path class="base" d="M30 246H610"/>
+  <path class="track" d="M30 246C420 246 430 246 446 246C458 246 462 206 474 206S490 246 502 246H610"/>
+  <g class="grow"><path class="peakfill" d="M206 246C240 246 246 152 270 152S300 246 334 246Z"/></g>
+  <path class="on contact" d="M270 258C290 300 440 304 474 292"/>
+  <text class="lab" x="30" y="306">{{ L.exp }}</text>
+  <path class="base thick" d="M30 338H610"/><rect class="gene" x="474" y="328" width="112" height="20" rx="2"/>
+  <path class="tss" d="M474 328V308H492M487 303L493 308L487 313"/>
+  <g class="rna"><path d="M480 366q7 -8 14 0t14 0t14 0t14 0t14 0"/><path class="on" style="--k:1" d="M500 380q7 -8 14 0t14 0t14 0t14 0t14 0"/><path class="on" style="--k:2" d="M400 366q7 -8 14 0t14 0t14 0t14 0"/><path class="on" style="--k:3" d="M412 380q7 -8 14 0t14 0t14 0t14 0"/></g>
+</svg>

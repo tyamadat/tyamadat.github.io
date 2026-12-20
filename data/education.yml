@@ -1,0 +1,27 @@
+- degree: {en: Ph.D. in Biosciences, ja: 博士課程（生命科学）}
+  institution: {en: Heidelberg University, ja: ハイデルベルク大学}
+  location: {en: "Heidelberg, Germany", ja: ドイツ・ハイデルベルク}
+  start: "2022-06"
+  end: ""
+  details:
+    - en: "Institute: Zentrum für Molekulare Biologie der Universität Heidelberg (ZMBH)"
+      ja: 所属：ハイデルベルク大学分子生物学研究所（ZMBH）
+    - en: "Supervisor: Dr. Henrik Kaessmann"
+      ja: 指導教員：Dr. Henrik Kaessmann
+    - en: "Close collaborators: Dr. Mari Sepp and Dr. Ioannis Sarropoulos"
+      ja: 主な共同研究者：Dr. Mari Sepp、Dr. Ioannis Sarropoulos
+    - en: "Thesis advisory committee: Dr. Duncan Odom, Dr. Oliver Stegle, and Dr. Ralph Grand"
+      ja: 学位審査委員会：Dr. Duncan Odom、Dr. Oliver Stegle、Dr. Ralph Grand
+- degree: {en: Medical Doctor (M.D.), ja: 医学部医学科 卒業（M.D.）}
+  institution: {en: The University of Tokyo, ja: 東京大学}
+  location: {en: "Tokyo, Japan", ja: 東京}
+  start: "2016-04"
+  end: "2022-03"
+  details:
+    - en: Medical Scientist Training Program
+      ja: MD研究者育成プログラム
+      sub:
+        - en: "Supervisors: Dr. Hiroki R. Ueda and Dr. Shoi Shi"
+          ja: 指導教員：上田泰己、史蕭逸
+        - en: "Thesis title: Balance of background inward/outward current controls density and calcium setpoint of spindle oscillation"
+          ja: "論文題目：Balance of background inward/outward current controls density and calcium setpoint of spindle oscillation"

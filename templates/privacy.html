@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block main %}
+<article class="wrap paper"><h1>{{ ui.privacy }}</h1><div class="body">
+{% if lang == "en" %}
+<p>This website sets no cookies and shows no advertising. It is hosted on GitHub Pages, and GitHub may log technical data such as IP addresses for security.</p>
+{% if p.goatcounter %}<p>Visits are counted with GoatCounter, which does not use cookies or follow visitors across websites. I see totals such as page views, referring websites, countries, and how often the CV is downloaded.</p>{% else %}<p>Visits are not counted at the moment.</p>{% endif %}
+<p>Questions: <a href="mailto:{{ p.email }}">{{ p.email }}</a></p>
+{% else %}
+<p>このウェブサイトはCookieを使用せず、広告も表示しません。サイトはGitHub Pagesで公開されており、GitHubが安全管理のためにIPアドレスなどの技術情報を記録することがあります。</p>
+{% if p.goatcounter %}<p>アクセス数の集計にはGoatCounterを使用しています。Cookieは使わず、他のサイトにまたがる追跡も行いません。確認できるのは、閲覧数、参照元サイト、国、CVのダウンロード数などの集計値です。</p>{% else %}<p>現在、アクセス数の集計は行っていません。</p>{% endif %}
+<p>お問い合わせ：<a href="mailto:{{ p.email }}">{{ p.email }}</a></p>
+{% endif %}
+</div></article>
+{% endblock %}

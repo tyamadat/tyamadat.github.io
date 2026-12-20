@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% import "macros.html" as m %}
+{% block main %}
+<article class="wrap paper">
+  <p class="source"><i lang="en">{{ paper.journal }}</i> · {{ pretty_date(paper.date, lang) }}{% if paper.type == "preprint" %} · {{ ui.preprint }}{% endif %}</p>
+  <h1>{{ paper.short[lang] }}{{ m.tag(paper, ui) }}</h1>
+  {% if paper.id in animations %}<figure>{% include "animations/" + paper.id + ".svg" %}<figcaption>{{ paper.figure_note[lang] if paper.figure_note else ui.schematic }}</figcaption></figure>{% endif %}
+  <div class="body"><p>{{ paper.summary[lang] }}</p>{{ m.links(paper, ui) }}</div>
+  <div class="cite"><p class="ptitle" lang="en">{{ paper.title }}</p>{{ m.author_list(paper, ui) }}<p class="fine">{{ ui.marks }}</p>
+    <p class="fine">DOI: <a href="https://doi.org/{{ paper.doi }}">{{ paper.doi }}</a></p></div>
+  <p class="more"><a href="{{ prefix }}/publications/">{{ ui.back_publications }}</a></p>
+</article>
+{% endblock %}

@@ -1,0 +1,15 @@
+{% set L = {
+ "en": {"sp": ["Human", "Bonobo", "Macaque", "Marmoset", "Mouse", "Opossum"], "all": "shared by all", "pri": "primates", "hum": "human only", "t": "Open chromatin in six mammals", "alt": "Evolutionary tree of human, bonobo, macaque, marmoset, mouse and opossum, each with a track of open chromatin. One peak is shared by all six, one appears only in primates and one only in humans."},
+ "ja": {"sp": ["ヒト", "ボノボ", "マカク", "マーモセット", "マウス", "オポッサム"], "all": "全種に共通", "pri": "霊長類", "hum": "ヒトのみ", "t": "6種の哺乳類で開いているクロマチン", "alt": "ヒト、ボノボ、マカク、マーモセット、マウス、オポッサムの系統樹と、それぞれのクロマチンの開き具合。一つのピークは6種すべてに共通し、一つは霊長類のみ、一つはヒトのみに見られる。"}
+}[lang] %}
+<svg class="anim mammals" viewBox="0 0 640 400" role="img" aria-label="{{ L.alt }}" data-play>
+  <text class="lab" x="30" y="38">{{ L.t }}</text>
+  <path class="stem" pathLength="1" d="M140 70.0H122V120H140M122 95.0H104V170H140M104 132.5H86V220H140M86 176.2H68V270H140M68 223.1H50V320H140M50 271.6H30"/>
+  {% for name in L.sp %}{% set y = 70 + 50 * loop.index0 %}
+  <g class="row" style="--k:{{ 5 - loop.index0 }}"><text x="150" y="{{ y + 6 }}"{% if loop.first %} class="red"{% endif %}>{{ name }}</text>
+    <path class="base" d="M262 {{ y + 12 }}H610"/>
+    <path class="pk1" style="transform-origin:0 {{ y + 12 }}px" d="M280 {{ y + 12 }}c16 0 16 -34 30 -34s14 34 30 34Z"/>
+    {% if loop.index0 < 4 %}<path class="pk2" style="transform-origin:0 {{ y + 12 }}px" d="M400 {{ y + 12 }}c16 0 16 -30 30 -30s14 30 30 30Z"/>{% endif %}
+    {% if loop.first %}<path class="pk3" style="transform-origin:0 {{ y + 12 }}px" d="M520 {{ y + 12 }}c16 0 16 -36 30 -36s14 36 30 36Z"/>{% endif %}</g>{% endfor %}
+  <text class="lab" x="310" y="370" text-anchor="middle">{{ L.all }}</text><text class="lab" x="430" y="370" text-anchor="middle">{{ L.pri }}</text><text class="lab red" x="550" y="370" text-anchor="middle">{{ L.hum }}</text>
+</svg>

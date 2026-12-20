@@ -1,0 +1,20 @@
+committees:
+  - role: PhD student
+    institution: Heidelberg University
+    years: 2025-Now
+peer_review:
+  - journal: Science
+    together_with: Dr. Ioannis Sarropoulos, Dr. Mari Sepp, and Dr. Henrik Kaessmann
+    years: "2024"
+  - journal: Scientific Reports
+    together_with: Dr. Shoi Shi
+    years: "2021"
+  - journal: iScience
+    together_with: Dr. Hiroki R. Ueda
+    years: "2020"
+community:
+  - role: {en: Student Committee, ja: 学生委員}
+    organization:
+      en: Medical Scientist Training Program, The University of Tokyo
+      ja: 東京大学 MD研究者育成プログラム
+    years: "2018-2021"

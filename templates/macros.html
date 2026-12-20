@@ -1,0 +1,18 @@
+{% macro links(paper, ui) %}
+<ul class="links">
+  <li><a href="https://doi.org/{{ paper.doi }}" data-goatcounter-click="paper-{{ paper.id }}">{{ ui.preprint if paper.type == "preprint" else ui.paper }}</a></li>
+  {% if paper.code %}<li><a href="{{ paper.code }}" data-goatcounter-click="code-{{ paper.id }}">{{ ui.code }}</a></li>{% endif %}
+  {% if paper.app %}<li><a href="{{ paper.app }}" data-goatcounter-click="app-{{ paper.id }}">{{ ui.app }}</a></li>{% endif %}
+  {% if paper.press %}<li><a href="{{ paper.press.url }}">{{ ui.press }}</a>{{ " " if ui["press_" + paper.press.lang] }}{{ ui["press_" + paper.press.lang] }}</li>{% endif %}
+</ul>
+{% endmacro %}
+{% macro author_list(paper, ui) %}
+{% set names = authors(paper) %}
+{% if names|length > 12 %}
+<details class="authors"><summary>{{ names[:3]|join(", ") }} … {% for n in names[3:] if "<b>" in n %}{{ n }} … {% endfor %}{{ names[-1] }} <span>{{ ui.show_authors }} ({{ names|length }})</span></summary><p>{{ names|join(", ") }}</p></details>
+{% else %}
+<p class="authors">{{ names|join(", ") }}</p>
+{% endif %}
+{% endmacro %}
+{% macro tag(paper, ui) %}{% if paper.review %} <span class="review-tag">{{ ui.review }}</span>{% endif %}{% endmacro %}
+{% macro source(paper) %}<span class="source"><i lang="en">{{ paper.journal }}</i> {{ paper.date[:4] }}</span>{% endmacro %}

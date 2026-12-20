@@ -1,0 +1,74 @@
+# Builds the CV and the website from data/, then publishes them.
+# If anything fails, the version that is already online stays online.
+name: Build and publish
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Write the CV from data/
+        run: python scripts/cv.py
+
+      - name: Keep LaTeX packages between runs
+        uses: actions/cache@v6
+        with:
+          path: ~/tectonic-cache
+          key: tectonic-0.17.0-${{ hashFiles('cv/academic-cv.cls') }}
+          restore-keys: tectonic-0.17.0-
+
+      - name: Install the LaTeX compiler
+        env:
+          URL: https://github.com/tectonic-typesetting/tectonic/releases/download/tectonic%400.17.0/tectonic-0.17.0-x86_64-unknown-linux-musl.tar.gz
+          SHA256: 8533d07f9ccbd7a65824b9e0459041bca34af1eb33daba48f59215593753a3b7
+        run: |
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/tectonic.tar.gz" "$URL"
+          echo "$SHA256  $RUNNER_TEMP/tectonic.tar.gz" | sha256sum --check
+          tar -xzf "$RUNNER_TEMP/tectonic.tar.gz" -C "$RUNNER_TEMP"
+
+      - name: Make the CV PDF
+        env:
+          TECTONIC_CACHE_DIR: /home/runner/tectonic-cache
+        run: |
+          cd build/cv
+          "$RUNNER_TEMP/tectonic" cv.tex
+          cp cv.pdf ../cv.pdf
+
+      - name: Build the website
+        run: python build.py
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5

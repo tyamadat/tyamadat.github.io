@@ -1,0 +1,22 @@
+<ol class="chain" data-play>
+  {% for layer in data.research.layers %}
+  <li style="--i:{{ loop.index0 }}">
+    <div class="pic pic-{{ layer.id }}">
+      {% if layer.id == "genome" %}{{ icon("dna") }}
+      {% elif layer.id == "chromatin" %}
+      <svg viewBox="0 0 44 30" aria-hidden="true">
+        <path class="line" d="M1 22C4 22 4 22 5 22M15 22H29M39 22H43"/>
+        <g class="nucleosome"><circle cx="10" cy="20" r="5"/><path d="M5.6 17.6Q10 21.5 14.4 17.6M5.4 21.6Q10 25.5 14.6 21.6"/></g>
+        <g class="nucleosome"><circle cx="34" cy="20" r="5"/><path d="M29.6 17.6Q34 21.5 38.4 17.6M29.4 21.6Q34 25.5 38.6 21.6"/></g>
+        <path class="peak" d="M14 13C18 13 19 2.5 22 2.5S26 13 30 13"/>
+        <path class="element" d="M18.5 22H25.5"/>
+      </svg>
+      {% elif layer.id == "expression" %}{{ icon("mrna") }}{{ icon("protein") }}
+      {% elif layer.id == "celltype" %}{{ icon("cell") }}{{ icon("neuron") }}
+      {% else %}{{ icon("human") }}{% endif %}
+    </div>
+    <h3>{{ layer.name[lang] }}</h3>
+    <p>{{ layer.text[lang] }}</p>
+  </li>
+  {% endfor %}
+</ol>
