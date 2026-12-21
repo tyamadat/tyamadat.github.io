@@ -21,6 +21,7 @@
     - chromatin
     - expression
   code: https://gitlab.com/kaessmannlab/human-specific-cres
+  app: https://apps.kaessmannlab.org/human_specific_cre
   short:
     en: Identifying human-specific gene switches
     ja: ヒト特異的な遺伝子スイッチを同定する
