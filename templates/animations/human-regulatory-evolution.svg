@@ -1,9 +1,11 @@
 {% set L = {
- "en": {"anc": "Ancestral", "hum": "Human", "seq": "DNA sequence", "motif": "new binding motif", "acc": "Chromatin accessibility", "exp": "Gene expression", "alt": "One DNA letter changes from the ancestral to the human version. This completes a protein binding motif, a peak of open chromatin appears, and the nearby gene makes more RNA. Changing the letter back undoes the effect."},
- "ja": {"anc": "祖先型", "hum": "ヒト型", "seq": "DNA配列", "motif": "新たな結合モチーフ", "acc": "クロマチンの開き具合", "exp": "遺伝子発現", "alt": "DNAの一文字が祖先型からヒト型に変わると、タンパク質の結合モチーフが完成し、クロマチンが開いてピークが現れ、近くの遺伝子のRNAが増える。文字を元に戻すと、この効果も消える。"}
+ "en": {"anc": "Ancestral", "hum": "Human", "seq": "DNA sequence", "motif": "new binding motif", "acc": "Chromatin accessibility", "exp": "Gene expression", "alt": "One DNA letter changes from the version shared with other great apes to the human version. This completes a protein binding motif, a peak of open chromatin appears, and the nearby gene makes more RNA. Changing the letter back undoes the effect."},
+ "ja": {"anc": "祖先型", "hum": "ヒト型", "seq": "DNA配列", "motif": "新たな結合モチーフ", "acc": "クロマチンの開き具合", "exp": "遺伝子発現", "alt": "DNAの一文字が、他の大型類人猿と共通の祖先型からヒト型に変わると、タンパク質の結合モチーフが完成し、クロマチンが開いてピークが現れ、近くの遺伝子のRNAが増える。文字を元に戻すと、この効果も消える。"}
 }[lang] %}
 <svg class="anim cre" viewBox="0 0 640 400" role="img" aria-label="{{ L.alt }}" data-play>
   <g class="state"><text class="off" x="610" y="38" text-anchor="end">{{ L.anc }}</text><text class="on red" x="610" y="38" text-anchor="end">{{ L.hum }}</text></g>
+  <g class="icons"><g class="off">{{ figure("chimp", 448, 14, 30, right=True) }}{{ figure("gorilla", 486, 14, 30, right=True) }}{{ figure("orangutan", 520, 12, 32, right=True) }}</g>
+    <g class="on me">{{ figure("human", 520, 10, 34, right=True) }}</g></g>
   <text class="lab" x="30" y="38">{{ L.seq }}</text>
   <g class="letters">
     {% for c in "CATGACGCATC" %}{% if loop.index0 != 6 %}<text x="{{ 110 + loop.index0 * 32 }}" y="88"{% if 2 <= loop.index0 <= 8 %} class="core"{% endif %}>{{ c }}</text>{% endif %}{% endfor %}

@@ -43,8 +43,8 @@ selected: {en: Selected work, ja: 主な研究}
 all_publications: {en: All publications, ja: すべての論文}
 about: {en: About, ja: プロフィール}
 about_text:
-  en: I trained as a physician at the University of Tokyo and moved from models of sleep and the COVID-19 epidemic to evolution. I am now a PhD student with Henrik Kaessmann at Heidelberg University.
-  ja: 東京大学医学部を卒業後、睡眠やCOVID-19流行の数理モデルの研究を経て、進化の研究に進みました。現在はハイデルベルク大学のHenrik Kaessmann研究室で博士課程に在籍しています。
+  en: I trained as a physician at the University of Tokyo and moved from mathematical models to evolution of gene regulation. I am now a PhD student with Henrik Kaessmann at Heidelberg University.
+  ja: 東京大学医学部を卒業後、数理モデルの研究を経て、遺伝子制御の進化の研究に進みました。現在はハイデルベルク大学のHenrik Kaessmann研究室で博士課程に在籍しています。
 see_cv: {en: See my CV, ja: CVを見る}
 contact: {en: Contact, ja: 連絡先}
 bookshelf: {en: Recently read, ja: 最近読んだ本}

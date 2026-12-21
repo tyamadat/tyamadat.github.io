@@ -59,7 +59,7 @@ path:
       ja: 欠けているエピゲノムデータを補完する計算手法に取り組みました。
   - years: 2022–
     place: {en: Henrik Kaessmann lab, ja: Henrik Kaessmann研究室}
-    title: {en: Evolution, ja: 進化}
+    title: {en: Evolution of gene regulation, ja: 遺伝子制御の進化}
     text:
       en: I study how gene regulation evolved. I began by comparing the developing cerebellum across mammals. I now ask how genetic changes specific to humans altered gene regulation across many tissues and cell types.
       ja: 遺伝子制御の進化を研究しています。はじめに、発生期の小脳を哺乳類の種間で比較しました。現在は、ヒトに特異的な遺伝的変化が、さまざまな組織や細胞種の遺伝子制御をどのように変えたのかを調べています。
@@ -67,5 +67,5 @@ path:
   - years: {en: Future, ja: 将来}
     title: {en: "What's next?", ja: これから}
     text:
-      en: The changes that made us human may also influence who gets ill. I want to connect evolution to disease susceptibility in human populations. Beyond humans, I want to understand how genetic changes give rise to phenotypic innovations across the tree of life.
-      ja: 私たちをヒトにした変化は、病気のかかりやすさにも関わっているかもしれません。進化の研究を、ヒト集団における疾患感受性の理解につなげたいと考えています。さらにその先では、ヒトに限らず生命の系統樹全体を見渡し、新しい表現型がどのような遺伝的変化から生まれるのかを明らかにすることを目指しています。
+      en: I want to understand human evolution across tissues and cell types, across molecular layers to phenotypes, and across developmental stages. Moreover, the changes that made us human may also influence who gets ill. I want to connect evolution to disease susceptibility in human populations. Beyond humans, I want to understand how genetic changes give rise to phenotypic innovations across the tree of life.
+      ja: ヒトの進化を、さまざまな組織や細胞種にわたって、分子の階層から表現型まで、そして発生の各段階を通して理解したいと考えています。また、私たちをヒトにした変化は、病気のかかりやすさにも関わっているかもしれません。進化の研究を、ヒト集団における疾患感受性の理解につなげたいと考えています。さらにその先では、ヒトに限らず生命の系統樹全体を見渡し、新しい表現型がどのような遺伝的変化から生まれるのかを明らかにすることを目指しています。

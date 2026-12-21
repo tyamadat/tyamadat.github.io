@@ -49,6 +49,17 @@ def shape(name):
     return Markup(re.sub(r"</?svg[^>]*>", "", svg).strip())
 
 
+def figure(name, x, y, height, right=False):
+    """A silhouette drawn inside another drawing: `height` tall with its top at `y`,
+    starting at `x` (or ending there, with right=True)."""
+    svg = (ROOT / "assets/img/key" / f"{name}.svg").read_text(encoding="utf-8")
+    box = [float(v) for v in re.search(r'viewBox="([^"]+)"', svg)[1].split()]
+    width = height * box[2] / box[3]
+    x = x - width if right else x
+    return Markup(svg.strip().replace(
+        "<svg ", f'<svg aria-hidden="true" x="{x:.1f}" y="{y:.1f}" width="{width:.1f}" height="{height:.1f}" ', 1))
+
+
 def person(data, lang):
     p = data["profile"]
     other = "ja" if lang == "en" else "en"
@@ -92,7 +103,7 @@ def main():
 
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=True,
                       undefined=Undefined, trim_blocks=True, lstrip_blocks=True)
-    env.globals.update(icon=icon, shape=shape, authors=authors_html, pretty_date=pretty_date, year=date.today().year)
+    env.globals.update(icon=icon, shape=shape, figure=figure, authors=authors_html, pretty_date=pretty_date, year=date.today().year)
     animations = {p.stem for p in (ROOT / "templates/animations").glob("*.svg")}
     thumbs = {p.stem for p in (ROOT / "templates/thumbs").glob("*.svg")}
     main_papers = [p for p in data["publications"] if p["group"] == "main"]

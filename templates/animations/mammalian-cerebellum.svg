@@ -1,6 +1,6 @@
 {% set L = {
- "en": {"sp": ["Human", "Bonobo", "Macaque", "Marmoset", "Mouse", "Opossum"], "all": "shared by all", "pri": "primates", "hum": "human only", "t": "Open chromatin in six mammals", "alt": "Evolutionary tree of human, bonobo, macaque, marmoset, mouse and opossum, each with a track of open chromatin. One peak is shared by all six, one appears only in primates and one only in humans."},
- "ja": {"sp": ["ヒト", "ボノボ", "マカク", "マーモセット", "マウス", "オポッサム"], "all": "全種に共通", "pri": "霊長類", "hum": "ヒトのみ", "t": "6種の哺乳類で開いているクロマチン", "alt": "ヒト、ボノボ、マカク、マーモセット、マウス、オポッサムの系統樹と、それぞれのクロマチンの開き具合。一つのピークは6種すべてに共通し、一つは霊長類のみ、一つはヒトのみに見られる。"}
+ "en": {"sp": ["Human", "Bonobo", "Macaque", "Marmoset", "Mouse", "Opossum"], "all": "shared by all", "pri": "primate-specific", "hum": "human only", "t": "Open chromatin in 240 mammals (only six representatives are shown)", "alt": "Evolutionary tree of six of 240 mammals: human, bonobo, macaque, marmoset, mouse and opossum, each with a track of open chromatin. One peak is shared by all six, one appears only in primates and one only in humans."},
+ "ja": {"sp": ["ヒト", "ボノボ", "マカク", "マーモセット", "マウス", "オポッサム"], "all": "全種に共通", "pri": "霊長類特異的", "hum": "ヒトのみ", "t": "240種の哺乳類で開いているクロマチン（代表の6種のみ表示）", "alt": "240種の哺乳類のうち代表の6種（ヒト、ボノボ、マカク、マーモセット、マウス、オポッサム）の系統樹と、それぞれのクロマチンの開き具合。一つのピークは6種すべてに共通し、一つは霊長類のみ、一つはヒトのみに見られる。"}
 }[lang] %}
 <svg class="anim mammals" viewBox="0 0 640 400" role="img" aria-label="{{ L.alt }}" data-play>
   <text class="lab" x="30" y="38">{{ L.t }}</text>
