@@ -65,7 +65,6 @@ press_ja: {en: "(Japanese)", ja: ""}
 press_en: {en: "", ja: （英語）}
 thumb_note: {en: The small drawings are schematic. They are not figures from the papers., ja: 小さな図は内容を簡略化した模式図で、論文中の図ではありません。}
 show_authors: {en: Show all authors, ja: 全著者を表示}
-schematic: {en: "Schematic, not to scale.", ja: 模式図（実際の縮尺ではありません）}
 download_pdf: {en: Download PDF, ja: PDFをダウンロード}
 open_pdf: {en: Open PDF, ja: PDFを開く}
 pdf_missing: {en: The PDF is being prepared., ja: PDFは準備中です。}

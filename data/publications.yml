@@ -151,9 +151,6 @@
   type: article
   doi: 10.3390/app12189236
   code: https://github.com/tyamadat/seir_pde
-  figure_note:
-    en: Positions from the effective distance map in the paper (first period analysed). Outline from Natural Earth.
-    ja: 論文の実効距離マップ（解析した最初の期間）に基づく位置。輪郭はNatural Earthによる。
   short:
     en: A map of Japan as the COVID-19 epidemic saw it
     ja: COVID-19の流行から見た日本地図
@@ -178,9 +175,6 @@
   press:
     url: https://www.jst.go.jp/pr/announce/20220222-2/index.html
     lang: ja
-  figure_note:
-    en: Simulated with the published model, using example parameters.
-    ja: 公開済みのモデルに例示用のパラメータを与えたシミュレーション。
   short:
     en: A mathematical model of sleep spindles
     ja: 睡眠紡錘波の数理モデル

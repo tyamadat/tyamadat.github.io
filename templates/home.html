@@ -13,7 +13,7 @@
   <div class="head"><h2>{{ ui.selected }}</h2></div>
   <ul class="works">
     {% for x in main_papers if x.summary %}
-    <li>{% if x.id in animations %}<figure>{% include "animations/" + x.id + ".svg" %}<figcaption>{{ x.figure_note[lang] if x.figure_note else ui.schematic }}</figcaption></figure>{% endif %}
+    <li>{% if x.id in animations %}<figure>{% include "animations/" + x.id + ".svg" %}</figure>{% endif %}
       <h3><a href="{{ prefix }}/papers/{{ x.id }}/">{{ x.short[lang] }}{{ m.tag(x, ui) }}</a></h3><p>{{ m.source(x) }}</p></li>
     {% endfor %}
   </ul>

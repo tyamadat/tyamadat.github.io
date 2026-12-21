@@ -99,7 +99,7 @@ def check(data):
         for field in ("code", "app"):
             c.url(where, paper.get(field))
         c.url(where, (paper.get("press") or {}).get("url"))
-        for field in ("short", "summary", "figure_note"):
+        for field in ("short", "summary"):
             if paper.get(field):
                 c.bilingual(where, paper, field)
 
