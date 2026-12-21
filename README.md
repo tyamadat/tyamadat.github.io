@@ -10,6 +10,15 @@ Website and CV of Tetsuya Yamada. Both are built from the files in `data/`, so e
 
 If there is a mistake in a file, the build stops, says what to fix, and the current website stays online.
 
+## Add a paper by DOI
+
+1. Open **Actions** → **Add paper** → **Run workflow**.
+2. Paste the DOI. Optionally choose *main*, and fill in co-first or corresponding authors (family names, separated by commas), code and press links.
+3. For the published version of a listed preprint, also paste the preprint's DOI under **Replaces preprint**. The entry is updated in place and keeps its page, links, summary and marks.
+4. Press **Run workflow**. The paper is saved to `publications.yml`, and the website and CV are rebuilt.
+
+A wrong or already listed DOI stops the run with a message, and nothing is changed. A short title (`short`), summary and animation for a main paper are added by hand.
+
 | File | Content |
 |---|---|
 | `publications.yml` | Papers and preprints |

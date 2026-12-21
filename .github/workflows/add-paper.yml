@@ -1,0 +1,86 @@
+# A form for adding a paper by its DOI: Actions → "Add paper" → Run workflow.
+# Only people with write access to this repository can run it.
+# It saves the entry to data/publications.yml and then starts "Build and publish".
+# If the DOI is wrong or already listed, it stops and changes nothing.
+name: Add paper
+
+on:
+  workflow_dispatch:
+    inputs:
+      doi:
+        description: "DOI (10.xxxx/... or https://doi.org/...)"
+        required: true
+        type: string
+      group:
+        description: "Main paper (first/co-first author) or other"
+        type: choice
+        options: [other, main]
+        default: other
+      cofirst:
+        description: "Co-first authors, family names separated by commas (optional, e.g. Yamada, Sepp)"
+        type: string
+      corresponding:
+        description: "Corresponding authors, family names separated by commas (optional)"
+        type: string
+      replaces:
+        description: "Replaces preprint: the preprint's DOI, if this is its published version (optional)"
+        type: string
+      code:
+        description: "Code link (optional)"
+        type: string
+      press:
+        description: "Press release link (optional)"
+        type: string
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: add-paper
+  cancel-in-progress: false
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Look up the DOI and add the paper
+        id: add
+        env:
+          DOI: ${{ inputs.doi }}
+          GROUP: ${{ inputs.group }}
+          COFIRST: ${{ inputs.cofirst }}
+          CORRESPONDING: ${{ inputs.corresponding }}
+          REPLACES: ${{ inputs.replaces }}
+          CODE: ${{ inputs.code }}
+          PRESS: ${{ inputs.press }}
+        run: python scripts/add_paper.py
+
+      - name: Check that the website and CV still build
+        run: |
+          python scripts/cv.py
+          python build.py
+
+      - name: Save the change
+        env:
+          MESSAGE: ${{ steps.add.outputs.message }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/publications.yml
+          git commit -m "$MESSAGE"
+          git push
+
+      # Changes saved by a workflow do not start other workflows by themselves.
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run build.yml --ref main
