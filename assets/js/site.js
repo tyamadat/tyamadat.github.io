@@ -1,3 +1,9 @@
+// The header stays at the top; once the page is scrolled it becomes slimmer, with a line below it.
+const header = document.querySelector(".top");
+const slim = () => header.classList.toggle("scrolled", scrollY > 8);
+addEventListener("scroll", slim, { passive: true });
+slim();
+
 // With a mouse, an animation in a list of papers stays still and plays only while the
 // pointer is over its entry (or a link in it has keyboard focus). On touch screens,
 // which show one entry at a time, it plays when it comes into view, like other drawings.

@@ -11,7 +11,7 @@ a{color:inherit;text-decoration-color:var(--branch);text-underline-offset:.2em;t
 :focus-visible{outline:2px solid var(--red);outline-offset:4px}
 .wrap{width:min(76rem,100% - clamp(2.5rem,8vw,7rem));margin-inline:auto}
 .skip{position:absolute;left:-99rem}.skip:focus{left:1rem;top:1rem;background:var(--bg);padding:.5rem 1rem;z-index:9}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem 2rem;flex-wrap:wrap;padding-block:1.6rem}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem 2rem;flex-wrap:wrap;padding-block:1.6rem;position:sticky;top:0;z-index:10;--rule:var(--bg);border-image:linear-gradient(to top,var(--rule) 1px,var(--bg) 1px) fill 0//0 100vmax}.top.scrolled{padding-block:.9rem;--rule:var(--line)}html{scroll-padding-top:5.5rem}@media(prefers-reduced-motion:no-preference){.top{transition:padding-block .2s}}
 .brand{font:600 1.1rem var(--sans);letter-spacing:-.01em;text-decoration:none}.top nav{margin-left:auto;display:flex;gap:clamp(1rem,2.5vw,2rem)}.top nav a{text-decoration:none}.top nav a:hover,.top nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:.4em}
 main>section{padding-block:clamp(2rem,4.5vw,3.8rem)}
 .head{display:grid;gap:.6rem;margin-bottom:clamp(1.8rem,4vw,3rem)}.head p,.intro{color:var(--mid);max-width:36em}
@@ -95,9 +95,9 @@ footer{border-top:1px solid var(--line);padding-block:3rem;margin-top:3rem;displ
 @keyframes draw{to{stroke-dashoffset:0}}@keyframes show{to{opacity:1}}
 @keyframes on{0%,20%{opacity:0}25%,78%{opacity:1}83%,100%{opacity:0}}@keyframes off{0%,20%{opacity:1}25%,78%{opacity:0}83%,100%{opacity:1}}
 @keyframes grow{0%,28%{transform:scaleY(0)}38%,78%{transform:scaleY(1)}88%,100%{transform:scaleY(0)}}@keyframes rna{0%,38%{opacity:0}44%,80%{opacity:1}88%,100%{opacity:0}}
-@media print{.top nav,footer .links,.viewer{display:none}}
+@media print{.top nav,footer .links,.viewer{display:none}.top{position:static;border-image:none}}
 @media(max-width:40rem){.tree .names text{font-size:6.1px}.tree .change text{font-size:7.6px}:lang(ja) .tree .names text{font-size:5.8px}:lang(ja) .tree .change text{font-size:6.8px}.anim text{font-size:20px}:lang(ja) .anim text{font-size:20px}}
-@media(max-width:40rem){.top .toggle{margin-left:auto}.top nav{order:3;width:100%;margin-left:0;gap:1.6rem}}
+@media(max-width:40rem){html{scroll-padding-top:8rem}.top .toggle{margin-left:auto}.top nav{order:3;width:100%;margin-left:0;gap:1.6rem}}
 /* small figures in the publication list: still, without labels */
 .thumb{max-width:15rem}.thumb:empty{display:none}.thumb .anim{border:0}.thumb .anim text{display:none}.thumb .cre .letters text{display:inline}.thumb .draw path{stroke-width:4}.draw .soft{stroke:var(--branch)}.draw .hot{stroke:var(--red)}.draw .fill{fill:var(--far);stroke:none}.draw .fillred{fill:var(--red);stroke:none}.draw .fillmid{fill:var(--branch);stroke:none}.draw circle{fill:var(--branch)}.draw .r{fill:var(--red)}.draw .k{fill:var(--ink)}
 @media(min-width:48rem){.pubs>li>div:last-child{grid-column:3}}
