@@ -60,6 +60,21 @@ def figure(name, x, y, height, right=False):
         "<svg ", f'<svg aria-hidden="true" x="{x:.1f}" y="{y:.1f}" width="{width:.1f}" height="{height:.1f}" ', 1))
 
 
+def new_tab(page, site):
+    """Links to other websites open in a new tab."""
+    def fix(m):
+        tag = m.group(0)
+        href = re.search(r'href="([^"]*)"', tag)
+        if not href or not re.match(r"https?://", href[1]) or href[1].startswith(site) or "target=" in tag:
+            return tag
+        if 'rel="' in tag:
+            tag = re.sub(r'rel="([^"]*)"', lambda r: f'rel="{r[1]} noopener"', tag, count=1)
+        else:
+            tag = tag[:-1] + ' rel="noopener">'
+        return tag[:-1] + ' target="_blank">'
+    return re.sub(r"<a\s[^>]*>", fix, page)
+
+
 def person(data, lang):
     p = data["profile"]
     other = "ja" if lang == "en" else "en"
@@ -124,7 +139,7 @@ def main():
             animations=animations, thumbs=thumbs, has_pdf=pdf.exists(), **extra)
         target = OUT / path.strip("/") / "index.html"
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(page, encoding="utf-8")
+        target.write_text(new_tab(page, site), encoding="utf-8")
         if route != "privacy":
             sitemap.append(path)
 
