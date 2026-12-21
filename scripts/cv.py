@@ -164,7 +164,7 @@ def document(data, today):
 \address{{ZMBH{dot}Heidelberg University, {tex(p['address']['en'])}}}
 \email{{{p['email']}}}
 \github{{{p['github']}}}
-\twitter{{@{p['twitter']}}}
+\bluesky{{{p['bluesky']}}}
 \extrainfo{{\textcolor{{orcidlogocol}}{{\aiOrcid}} \href{{https://orcid.org/{p['orcid']}}}{{{p['orcid']}}}}}
 \begin{{document}}
 \makecvheader

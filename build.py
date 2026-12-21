@@ -72,7 +72,7 @@ def person(data, lang):
         "knowsAbout": ["Human evolution", "Evolutionary genomics", "Gene regulation", "Cis-regulatory elements", "Deep learning"],
         "sameAs": [f"https://orcid.org/{p['orcid']}", f"https://scholar.google.com/citations?user={p['scholar']}",
                    f"https://researchmap.jp/{p['researchmap']}", f"https://github.com/{p['github']}",
-                   f"https://x.com/{p['twitter']}", f"https://www.linkedin.com/in/{p['linkedin']}"],
+                   f"https://bsky.app/profile/{p['bluesky']}", f"https://www.linkedin.com/in/{p['linkedin']}"],
     }
 
 

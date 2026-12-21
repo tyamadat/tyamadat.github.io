@@ -6,7 +6,7 @@
 {% endmacro %}
 {% block main %}
 <section class="wrap page-head cvhead"><div><h1>CV</h1><p>{{ p.role[lang] }}<br>{{ p.affiliation[lang] }}</p></div>
-  {% if has_pdf %}<div class="buttons"><a class="button" href="/cv.pdf" download="Tetsuya_Yamada_CV.pdf" data-goatcounter-click="cv-download">{{ ui.download_pdf }}</a><a class="button quiet" href="/cv.pdf" data-goatcounter-click="cv-open">{{ ui.open_pdf }}</a></div>{% else %}<p class="fine">{{ ui.pdf_missing }}</p>{% endif %}
+  {% if has_pdf %}<div class="buttons"><a class="button" href="/cv.pdf" download="Tetsuya_Yamada_CV.pdf" data-goatcounter-click="cv-download">{{ ui.download_pdf }}</a><a class="button quiet" href="/cv.pdf" target="_blank" rel="noopener" data-goatcounter-click="cv-open">{{ ui.open_pdf }}</a></div>{% else %}<p class="fine">{{ ui.pdf_missing }}</p>{% endif %}
 </section>
 <section class="wrap cv">
   <h2>{{ ui.education }}</h2>

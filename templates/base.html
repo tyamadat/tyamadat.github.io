@@ -18,7 +18,6 @@
 <meta property="og:locale" content="{{ 'ja_JP' if lang == 'ja' else 'en_US' }}">
 <meta property="og:image" content="{{ site }}/assets/img/share.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:creator" content="@{{ p.twitter }}">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/css/site.css?v={{ version }}">
@@ -52,7 +51,7 @@
     <li><a rel="me" href="https://orcid.org/{{ p.orcid }}">ORCID</a></li>
     <li><a rel="me" href="https://researchmap.jp/{{ p.researchmap }}">researchmap</a></li>
     <li><a rel="me" href="https://github.com/{{ p.github }}">GitHub</a></li>
-    <li><a rel="me" href="https://x.com/{{ p.twitter }}">X</a></li>
+    <li><a rel="me" href="https://bsky.app/profile/{{ p.bluesky }}">Bluesky</a></li>
     <li><a rel="me" href="https://www.linkedin.com/in/{{ p.linkedin }}">LinkedIn</a></li>
   </ul>
   <p class="fine">© {{ year }} {{ p.name[lang] }} · <a href="{{ prefix }}/privacy/">{{ ui.privacy }}</a></p>
